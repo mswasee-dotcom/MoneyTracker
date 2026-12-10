@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="MoneyTracker">
@@ -19,7 +19,8 @@
    LAYOUT: one phone column, sticky header, bottom tab bar with a raised add button, sheets slide up. */
 :root{color-scheme:light dark;--bg:light-dark(#F2F4FA,#090D1C);--card:light-dark(#fff,#121833);--ink:light-dark(#0E1430,#EEF1FF);--mute:light-dark(#5D6585,#98A1C6);--line:light-dark(#E3E7F2,#222A4A);--co:light-dark(#2747F5,#4D69FF);--co2:light-dark(#1A33C4,#3049D9);--in:light-dark(#0C9A72,#33D6A3);--out:light-dark(#DC3D43,#FF7074);--soft:light-dark(#EBEEFC,#1A2147)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+html,body{touch-action:manipulation;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
 h1,h2,h3,.num{font-family:Sora,Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 button,input,select,textarea{font:inherit;color:inherit}
